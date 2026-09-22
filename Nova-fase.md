@@ -1,0 +1,1 @@
+Em 2026, o Open NFe inicia uma nova fase. O projeto foi remodelado e passou a ser organizado como uma série de Toolkits, reunindo bibliotecas, ferramentas e componentes especializados para desenvolvedores que trabalham com documentos fiscais eletrônicos. A nova proposta mantém aquilo que sempre foi essencial ao Open NFe: código aberto, colaboração e foco no desenvolvedor.
