@@ -1,0 +1,1 @@
+O Open NFe é uma solução de código-fonte aberto desenvolvida e mantida pela Rocha Digital Intelligence (RDI) desde 2009. Durante sua primeira fase, o Open NFe funcionou como um servidor local, geralmente utilizado como ponte (gateway) entre um ERP e os ambientes da SEFAZ. A solução acompanhou a evolução dos diferentes layouts e Notas Técnicas ao longo dos anos.
