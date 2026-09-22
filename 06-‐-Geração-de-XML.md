@@ -1,6 +1,7 @@
 Observe a seguir um exemplo de código fonte em C# já utilizando campos da Reforma Tributária como IBS e CBS. O método a ser chamado é ObterXMLNFe, enviando um objeto que represente uma Nota de Produto. A classe NotaProduto representa uma estrutura montada pelo seu ERP e que possua emitente, destinatário, itens da nota, endereço de entrega, enfim, um Nota Fiscal de Produtos. Os enums TipoPessoa, TipoEntradaSaida, TipoFinalidade, TipoModalidadeFrete, TipoMeioPagamento, TipoFormaPgto, CST e CSOSNICMS são sugeridos ao final do código. Modifique o código de acordo com a realidade do seu software.<br>
 <br>
-`
+<br>
+<code>
 using RDI.NFe2.SchemaXML.NFe_v400;
 using RDI.NFe2.SchemaXML;
 ...
@@ -965,4 +966,4 @@ public static TNFe ObterNFe(NotaProduto np)
 
 }
 
-            `
+</code>
