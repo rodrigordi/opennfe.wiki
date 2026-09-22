@@ -1,1 +1,1 @@
-Welcome to the opennfe wiki!
+Bem vindo à wiki do Open NFe!
