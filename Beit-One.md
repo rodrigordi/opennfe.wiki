@@ -1,0 +1,1 @@
+Todo o conhecimento e tecnologia do Open NFe foram também absorvidos pela nossa plataforma em nuvem, o Beit One. Através dela continuamos auxiliando os desenvolvedores no objetivo de habilitar emissão de NFe e NFSe em seus ERPs. E não apenas isso, mas também: dados na web, integração com ecommerce, dispositivos, rastreadores, etc. Tem um desafio técnico? Compartilhe conosco.
